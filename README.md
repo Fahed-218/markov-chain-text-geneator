@@ -1,2 +1,2 @@
-# markov-chain-text-geneator
+# markov-chain-text-generator
 markov project
